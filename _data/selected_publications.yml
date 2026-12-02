@@ -4,11 +4,11 @@
   teaser: "/images/publications/budgetsplat.gif"
   links:
     - label: "Project"
-      url: ""
+      url: "https://yuhsihu.github.io/BudgetSplat/"
     - label: "Paper"
       url: "https://arxiv.org/abs/2611.06593"
     - label: "Code"
-      url: ""
+      url: "https://github.com/YuhsiHu/BudgetSplat"
   
 - title: "CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting"
   venue: "WACV 2027"
