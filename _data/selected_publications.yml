@@ -11,14 +11,14 @@
       url: "https://github.com/YuhsiHu/BudgetSplat"
   
 - title: "CrossPressor: Scalable Cross-View Fusion for Feed-Forward 3D Gaussian Splatting"
-  venue: "WACV 2027"
+  venue: "WACV 2027 Oral"
   authors: "**Yuxi Hu**, Wenhao Dong, Jun Zhang, Friedrich Fraundorfer"
   teaser: "/images/publications/crosspressor.gif"
   links:
     - label: "Project"
       url: "https://yuhsihu.github.io/CrossPressor/"
     - label: "Paper"
-      url: "https://arxiv.org/abs/2611.06258"
+      url: "https://openaccess.thecvf.com/content/WACV2027/html/Hu_CrossPressor_Scalable_Cross-View_Fusion_for_Feed-Forward_3D_Gaussian_Splatting_WACV_2027_paper.html"
     - label: "Code"
       url: "https://github.com/YuhsiHu/CrossPressor"
 
